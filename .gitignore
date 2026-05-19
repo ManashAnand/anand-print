@@ -4,3 +4,15 @@ target/
 .DS_Store
 *.local
 src-tauri/gen/
+
+# Built app bundles (test builds)
+*.app
+*.dmg
+*.exe
+*.msi
+*-setup.exe
+bundle/
+
+# Icon generation temp files
+/tmp/*.iconset
+make_icons.py
